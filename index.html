@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ankur Adhikari • Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<header class="nav">
+  <div class="brand">
+    <div class="logoA">A</div>
+    <div class="name">Ankur</div>
+  </div>
+
+  <nav>
+    <ul id="navLinks">
+      <li><a class="active" href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#certs">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Theme Toggle -->
+  <button id="themeToggle" class="theme-toggle" aria-label="Toggle color theme">
+    <!-- Sun -->
+    <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 4.5a1 1 0 0 0 1-1V2a1 1 0 1 0-2 0v1.5a1 1 0 0 0 1 1Zm0 17a1 1 0 0 0-1 1V24a1 1 0 1 0 2 0v-1.5a1 1 0 0 0-1-1Zm7.95-13.45 1.06-1.06a1 1 0 1 0-1.42-1.42l-1.06 1.06a1 1 0 0 0 1.42 1.42ZM4.41 19.59l-1.06 1.06a1 1 0 1 0 1.42 1.42l1.06-1.06a1 1 0 1 0-1.42-1.42ZM4.5 12a1 1 0 0 0-1-1H2a1 1 0 1 0 0 2h1.5a1 1 0 0 0 1-1Zm19 0a1 1 0 0 0-1-1H21a1 1 0 1 0 0 2h1.5a1 1 0 0 0 1-1ZM4.41 4.41 3.35 3.35a1 1 0 1 0-1.42 1.42l1.06 1.06a1 1 0 1 0 1.42-1.42ZM20.65 20.65l1.06 1.06a1 1 0 1 0 1.42-1.42l-1.06-1.06a1 1 0 1 0-1.42 1.42ZM12 7a5 5 0 1 0 0 10A5 5 0 0 0 12 7Z"/>
+    </svg>
+    <!-- Moon -->
+    <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 1 0 21 12.79Z"/>
+    </svg>
+  </button>
+</header>
+
+<main class="container">
+
+  <section id="home" class="section hero">
+    <div>
+      <div class="eyebrow">Full-Stack Developer</div>
+      <h1 class="title">Hi, I’m <span class="accent">Ankur</span><br/>Adhikari from USA</h1>
+      <p class="subtitle">
+       I design and develop high-performance web applications, scalable backend systems, and secure cloud solutions on AWS. 
+       With professional experience at American Express and Verisk Analytics, I specialize in Java, Spring Boot, React, SQL, and
+       AWS to deliver efficient, reliable, and business-driven technology solutions.
+      </p>
+
+      <div class="pills">
+        <span class="pill">AWS Certified</span>
+        <span class="pill">Spring Boot</span>
+        <span class="pill">React.js</span>
+        <span class="pill">PostgreSQL</span>
+      </div>
+
+      <div class="cta">
+        <a href="#portfolio" class="btn primary">View Projects</a>
+        <a href="mailto:ankur.adh10@gmail.com" class="btn">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="portrait-wrap">
+      <img class="portrait" src="Background.jpg" alt="Ankur Adhikari portrait" />
+      <div class="glow"></div>
+    </div>
+  </section>
+
+  <section id="resume" class="section">
+    <div class="eyebrow">Résumé</div>
+    <h2 class="title">Ankur Adhikari — Resume</h2>
+    <div class="rule"></div>
+
+    <div class="resume-actions">
+      <a href="AdhikariAnkur-Resume.pdf" class="btn primary" target="_blank" rel="noopener">Open PDF</a>
+      <a href="AdhikariAnkur-Resume.pdf" class="btn" download>Download PDF</a>
+    </div>
+
+    <iframe class="resume-frame" src="AdhikariAnkur-Resume.pdf" title="Resume PDF"></iframe>
+  </section>
+
+  <section id="about" class="section">
+    <div class="eyebrow">About Me</div>
+    <h2 class="title">Developer, Problem Solver, Cloud Enthusiast</h2>
+    <div class="rule"></div>
+
+    <div class="about">
+      <div class="card">
+        <img class="about-photo" src="Grad.jpeg" alt="Ankur in graduation" />
+      </div>
+
+      <div>
+        <p class="copy">
+          Hi, I’m Ankur Adhikari — Full-Stack Developer & Cloud Enthusiast. I build high-performance web applications,
+          scalable backend systems, and secure cloud solutions. With experience at <strong>American Express</strong> and
+          <strong>Verisk Analytics</strong>, I focus on Java, Spring Boot, React.js, SQL, and AWS to deliver
+          reliable, user-friendly products. I’m AWS Certified and a two-time hackathon participant (Princeton & MIT),
+          passionate about solving complex problems and creating technology that makes an impact.
+        </p>
+
+        <div class="pills" style="margin-top:16px">
+          <span class="pill">Java</span>
+          <span class="pill">Spring Security • JWT</span>
+          <span class="pill">React</span>
+          <span class="pill">AWS (EC2 • S3 • Lambda)</span>
+          <span class="pill">PostgreSQL</span>
+          <span class="pill">CI/CD • Jenkins</span>
+        </div>
+
+        <div class="cta" style="margin-top:18px">
+          <a href="#services" class="btn">What I Do</a>
+          <a href="#contact" class="btn primary">Hire Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="eyebrow">Services</div>
+    <h2 class="title">How I Can Help</h2>
+    <div class="rule"></div>
+    <ul class="copy">
+      <li>Build full-stack apps with Java, Spring Boot & React.js.</li>
+      <li>Design RESTful APIs & integrate payments/auth.</li>
+      <li>Optimize PostgreSQL/MySQL for performance & reliability.</li>
+      <li>Deploy & manage AWS solutions (EC2, S3, Lambda).</li>
+      <li>CI/CD pipelines with Git and cloud-native workflows.</li>
+      <li>Security best practices (RBAC, JWT, OWASP).</li>
+    </ul>
+  </section>
+
+  <section id="portfolio" class="section">
+    <div class="eyebrow">Portfolio</div>
+    <h2 class="title">My Projects</h2>
+    <div class="rule"></div>
+
+    <div class="grid">
+      <article class="proj-card">
+        <div class="proj-media">
+          <img src="enterprise.png" alt="Enterprise Expense Management System" />
+        </div>
+        <div class="proj-body">
+          <h3 class="proj-title">Enterprise Expense Management</h3>
+          <p class="proj-desc">Java/Spring Boot microservices + React. RBAC (Spring Security, JWT), optimized PostgreSQL, CI/CD on Jenkins, deployed on AWS EC2 & S3.</p>
+          <div class="pills">
+            <span class="pill">Java</span><span class="pill">Spring Boot</span><span class="pill">PostgreSQL</span><span class="pill">AWS</span>
+          </div>
+          <div class="proj-cta">
+            <a class="btn" href="#" target="_blank" rel="noreferrer">Live</a>
+            <a class="btn" href="#" target="_blank" rel="noreferrer">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj-card">
+        <div class="proj-media">
+          <img src="booking.png" alt="Real-Time Event Booking Platform" />
+        </div>
+        <div class="proj-body">
+          <h3 class="proj-title">Real-Time Event Booking</h3>
+          <p class="proj-desc">Node.js/Express + React + Socket.io for live seat updates. Stripe payments, responsive UI, auto-scaling on AWS.</p>
+          <div class="pills">
+            <span class="pill">Node.js</span><span class="pill">React</span><span class="pill">MongoDB</span><span class="pill">Socket.io</span>
+          </div>
+          <div class="proj-cta">
+            <a class="btn" href="#" target="_blank" rel="noreferrer">Live</a>
+            <a class="btn" href="#" target="_blank" rel="noreferrer">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj-card">
+        <div class="proj-media">
+          <img src="candlestick.jpg" alt="Candlestick Pattern Trading Indicator" />
+        </div>
+        <div class="proj-body">
+          <h3 class="proj-title">Candlestick Trading Indicator</h3>
+          <p class="proj-desc">Custom TradingView/Pine Script alerts for high-probability reversal patterns in crypto & forex.</p>
+          <div class="pills">
+            <span class="pill">Pine Script</span><span class="pill">TradingView</span><span class="pill">Signals</span>
+          </div>
+          <div class="proj-cta">
+            <a class="btn" href="#" target="_blank" rel="noreferrer">Demo</a>
+            <a class="btn" href="#" target="_blank" rel="noreferrer">Script</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- NEW: Certifications -->
+  <section id="certs" class="section">
+    <div class="eyebrow">Certifications</div>
+    <h2 class="title">Badges & Achievements</h2>
+    <div class="rule"></div>
+    <p class="copy"></p>
+
+    <div class="grid cert-grid">
+      <!-- 1. AWS Certified Cloud Practitioner -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="AWS.jpg" alt="AWS Certified Cloud Practitioner badge (Add your image)" />
+        </div>
+        <div class="cert-body">
+          <h3 class="cert-title">AWS Certified Cloud Practitioner</h3>
+          <p class="cert-desc">Foundational cloud knowledge: core AWS services, security, architecture, billing, and support.</p>
+          <div class="cert-cta">
+            <a class="btn primary" href="https://www.credly.com/badges/f7688e2d-6757-47b9-a9ae-4418ce1ca341/linked_in_profile" target="_blank" rel="noreferrer">View Credential</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Programming Foundations with JavaScript, HTML & CSS -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="Front-end.jpg" alt="Programming Foundations with JavaScript, HTML & CSS badge" />
+        </div>
+        <div class="cert-body">
+          <h3 class="cert-title">Programming Foundations (JS, HTML & CSS)</h3>
+          <p class="cert-desc">Core web dev: DOM, responsive layout, events, and problem-solving with clean JS.</p>
+          <div class="cert-cta">
+            <a class="btn primary" href="https://coursera.org/share/eef8751adaf67213955b3845f63f8edf" target="_blank" rel="noreferrer">View Credential</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Java Programming: Solving Problems with Software -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="Cryptography.jpg" alt="Java Programming: Solving Problems with Software badge (Add your image)" />
+        </div>
+        <div class="cert-body">
+          <h3 class="cert-title">Java: Solving Problems with Software</h3>
+          <p class="cert-desc">Algorithms, debugging, file I/O, and modular design in Java.</p>
+          <div class="cert-cta">
+            <a class="btn primary" href="https://coursera.org/share/1f86a0e0056c28f59c8632e223a6d00d" target="_blank" rel="noreferrer">View Credential</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. Java Programming: Principles of Software Design -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="SoftwareDesign.jpg" alt="Java Programming: Principles of Software Design badge (Add your image)" />
+        </div>
+        <div class="cert-body">
+          <h3 class="cert-title">Java: Principles of Software Design</h3>
+          <p class="cert-desc">Refactoring, OOP, design principles & performance-minded patterns.</p>
+          <div class="cert-cta">
+            <a class="btn primary" href="https://coursera.org/share/a60c2efac722b219a952494a381c4d88" target="_blank" rel="noreferrer">View Credential</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. Java Programming: Data Structures -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="DataStructures.png" alt="Java Programming: Data Structures badge (Add your image)" />
+        </div>
+        <div class="cert-body">
+          <h3 class="cert-title">Java: Data Structures</h3>
+          <p class="cert-desc">Lists, maps, sets, graphs—efficient storage, retrieval, and algorithms.</p>
+          <div class="cert-cta">
+            <a class="btn primary" href="https://coursera.org/share/33fca70156c05236d3ebc58ac1b591cb" target="_blank" rel="noreferrer">View Credential</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. HackerRank Java Certification -->
+      <article class="cert-card">
+        <div class="cert-media">
+          <img src="Hackerrank.png" alt="HackerRank Java Certificate badge (Add your image)" />
+        </div>
+        <div class="cert-body">
+          <h3 class="cert-title">HackerRank Java (Certificate)</h3>
+          <p class="cert-desc">Hands-on coding challenges in Java—data types, OOP, strings, and problem solving.</p>
+          <div class="cert-cta">
+            <a class="btn primary" href="https://www.hackerrank.com/certificates/iframe/2c547b2ae554" target="_blank" rel="noreferrer">View Credential</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="section center">
+    <div class="eyebrow">Contact</div>
+    <h2 class="title">Let’s Build Something Great</h2>
+    <div class="rule" style="margin-inline:auto"></div>
+
+    <p class="copy">
+      Prefer email? <a href="mailto:ankur.adh10@gmail.com" class="link">ankur.adh10@gmail.com</a>
+      • Location: North Carolina, USA
+    </p>
+
+    <form id="contact-form" class="contact-form" action="https://formspree.io/f/mblkwglb" method="POST">
+      <div class="form-row">
+        <div class="form-field">
+          <label for="name">Enter your Name </label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="form-field">
+          <label for="email">Your Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text" required />
+      </div>
+
+      <div class="form-field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project..."></textarea>
+      </div>
+      <br>
+
+      <button class="btn primary" type="submit">Send Message</button>
+      <p id="form-status" class="form-status" aria-live="polite"></p>
+    </form>
+  </section>
+
+</main>
+
+<footer class="container">
+  <div class="footer-row">
+    <span>© <script>document.write(new Date().getFullYear())</script> Ankur Adhikari</span>
+    <span class="muted">Designed to perform. Developed to impress.</span>
+  </div>
+</footer>
+
+<script src="operator.js" defer></script>
+</body>
+</html>
